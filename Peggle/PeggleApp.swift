@@ -5,6 +5,7 @@
 //  Created by Jacob Kappler on 1/10/26.
 //
 
+import SwiftData
 import SwiftUI
 
 @main
@@ -13,5 +14,6 @@ struct PeggleApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Player.self)
     }
 }
